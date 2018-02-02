@@ -96,3 +96,12 @@ Per inserirla mi servo di un piano delle dimensioni della fotografia che intendo
 44.
 ![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura44topologia%20sotto.PNG)
 45.
+![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura45.aggiunta%20vertici%20con%20cut%20base%20tazza.PNG)
+46.
+![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura46.vista%20base%20tazza.PNG)
+47.
+![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura47.vista%20dall'alto.PNG)
+48.
+![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura48.turbosmooth.PNG)
+49.
+![](https://github.com/martinacarozza/labmod17_ex1/blob/master/img/tutorial/Cattura49.tazza%20solida.PNG)
